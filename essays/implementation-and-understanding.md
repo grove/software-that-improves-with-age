@@ -68,6 +68,10 @@ Other investigations need no more immediate justification than the importance of
 
 A continuous stream of automated investigations could nevertheless leave the maintainers no more knowledgeable than they were before. We need to distinguish between accumulating knowledge about a project and developing the understanding of the people responsible for it. Making knowledge available helps, but acquiring understanding still requires effort on our part.
 
+One way to examine whether the investigation improved our understanding is to ask a colleague to reason about a different recovery failure before showing the explanation. Could they predict which log records must survive, identify a misleading test, and work out what they still need to learn? We can offer help, then try another example with less help. This tests a different capability from giving a fresh agent the repository and seeing whether it finds the right procedure.
+
+[Software Engineering for the AI Age](https://github.com/grove/software-engineering-for-the-ai-age) explores that kind of practice from the perspective of a newcomer. Its [reader review guide](https://github.com/grove/software-engineering-for-the-ai-age/blob/main/reader-review.md) proposes evaluating reasoning on unfamiliar situations. We can borrow that distinction without treating an educational exercise as a test of operational readiness. A maintainer who understands the protocol and a repository that helps an agent use it are both valuable; neither is evidence of the other.
+
 ## A different way of working
 
 If AI substantially reduces the effort required to implement software, I suspect that most of the effort we save will initially be spent implementing more software. This is what our existing engineering practices and measures of productivity encourage us to do.
